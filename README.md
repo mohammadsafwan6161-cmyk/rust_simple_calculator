@@ -13,4 +13,4 @@ To run this project, you need to have **Rust** installed on your machine. You ca
 ## How to Run
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/আপন](https://github.com/আপন)ার-ইউজারনেম/rust-simple-calculator.git
+   git clone [https://github.com](https://github.com/user_name/rust-simple-calculator.git
